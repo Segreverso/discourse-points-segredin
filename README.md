@@ -27,3 +27,10 @@ O **Discourse Points Mall** é um plugin completo de gamificação, loja de resg
 ## Documentação Técnica e Roadmap
 
 Para informações detalhadas sobre as decisões de arquitetura, histórico de versões, correções de incidentes de compilação e plano de desenvolvimento, consulte o arquivo [ROADMAP.md](ROADMAP.md).
+
+---
+
+## Projetos Correlacionados no Ecossistema
+- [discourse-leaderboard-segredin](../discourse-leaderboard-segredin/README.md) — Redesign do `/leaderboard` (Hall da Fama) integrado a nicks/molduras VIP.
+- [discourse-vip-nicks](../discourse-vip-nicks/README.md) — Painel admin de nicks e molduras VIP (`window.SegredinVipNicks`).
+- [webmcp-sandbox](../webmcp-sandbox/README.md) — Ambiente de testes WebMCP citado na Fase 1 do roadmap.
